@@ -1,0 +1,28 @@
+# Ignore Binaries, Build and Intermediate
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Ignore user-specific files
+*.suo
+*.user
+*.userprefs
+*.log
+*.tlog
+*.vs/
+
+# Ignore project-specific local settings
+.vscode/
+.idea/
+
+# Ignore generated project files
+*.xcodeproj
+*.xcworkspace
+*.sln
+
+# Ignore packaged builds
+WindowsNoEditor/
+LinuxNoEditor/
+MacNoEditor/
